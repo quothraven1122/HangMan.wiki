@@ -1,2 +1,2 @@
-- [Links]()
+- [Links](https://github.com/quothraven1122/HangMan/wiki/Links)
 - [Credits]()
