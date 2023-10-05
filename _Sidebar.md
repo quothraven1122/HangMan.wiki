@@ -6,7 +6,7 @@
 - [Main Game Page](https://github.com/quothraven1122/HangMan/wiki/Main-Game-Page)
 - [End Page](https://github.com/quothraven1122/HangMan/wiki/End-Page)
 
-## 🚩 Links and Credits
+## 🚩 [Links and Credits](https://github.com/quothraven1122/HangMan/wiki/Links-and-Credits)
 - [Links]()
 - [Credits]()
 
