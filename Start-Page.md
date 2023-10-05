@@ -89,6 +89,8 @@
 <br><br>
 
 1-2 시작 버튼 누른 후 화면   
+<br>
+
 ![image](https://github.com/quothraven1122/HangMan/assets/102286920/089fcc9d-28c9-44e3-866f-ea67875178f6)   
 * Start 버튼에 클릭을 위한 addEventListener을 달았다.
 * json 파일에 저장된 단어들을 꺼내냈다. 
