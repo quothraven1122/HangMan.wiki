@@ -8,6 +8,6 @@
 
 ## 🚩 [Links and Credits](https://github.com/quothraven1122/HangMan/wiki/Links-and-Credits)
 - [Links](https://github.com/quothraven1122/HangMan/wiki/Links)
-- [Credits]()
+- [Credits](https://github.com/quothraven1122/HangMan/wiki/Credits)
 
 
