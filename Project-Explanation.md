@@ -1,3 +1,3 @@
-- [Start Page 1]()
-- [Main Game Page 2]()
-- [End Page 1]()
+- [Start Page]()
+- [Main Game Page]()
+- [End Page]()
