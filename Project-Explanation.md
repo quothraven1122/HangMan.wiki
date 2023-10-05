@@ -1,3 +1,3 @@
-- [Start Page]()
+- [Start Page](https://github.com/quothraven1122/HangMan/wiki/Start-Page)
 - [Main Game Page]()
 - [End Page]()
