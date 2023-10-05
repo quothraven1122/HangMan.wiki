@@ -7,3 +7,6 @@ https://github.com/Personal-Hangman-Game/HangMan
 
 **배포 링크:**    
 https://personal-hangman-game.github.io/HangMan/
+
+**티스토리 정리 링크:**   
+https://capprojectfactory.tistory.com/4
